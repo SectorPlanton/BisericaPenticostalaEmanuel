@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galerie Video - Biserica Penticostală Emanuel Deva</title>
+<meta name="description" content="Galeria video a Bisericii Penticostale Emanuel Deva">
+
+<!-- Favicon for all devices -->
+<link rel="icon" type="image/x-icon" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="shortcut icon" type="image/x-icon" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+
+<!-- Apple Touch Icon -->
+<link rel="apple-touch-icon" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="57x57" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="60x60" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="72x72" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="76x76" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="114x114" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="120x120" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="144x144" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="152x152" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+
+<!-- Android Chrome -->
+<link rel="icon" type="image/png" sizes="192x192" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+<link rel="icon" type="image/png" sizes="512x512" href="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg">
+
+<!-- Web App Manifest -->
+<meta name="theme-color" content="#1a1f2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Emanuel Deva">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #1a1f2e;
+    --accent: #d4a574;
+    --accent-dark: #b8915f;
+    --light: #f9f7f4;
+    --text: #2c3e50;
+    --text-light: #64748b;
+    --white: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text);
+    background: var(--light);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header & Navigation */
+header {
+    position: fixed;
+    width: 100%;
+    background: rgba(26, 31, 46, 0.95);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav img {
+    height: 60px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.nav img:hover {
+    transform: scale(1.05);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    position: relative;
+    letter-spacing: 0.3px;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background: var(--white);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Page Header */
+.page-header {
+    padding: 150px 0 80px;
+    background: linear-gradient(135deg, var(--primary) 0%, #2c3a4d 100%);
+    color: var(--white);
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Video Section */
+.video-section {
+    padding: 80px 0;
+}
+
+.video-filter {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    padding: 12px 30px;
+    margin: 0 8px;
+    background: var(--white);
+    color: var(--text);
+    border: 2px solid var(--accent);
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--accent);
+    color: var(--white);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.video-item {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.video-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.video-thumbnail {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.video-thumbnail iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    color: var(--primary);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.video-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.video-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(212, 165, 116, 0.2);
+}
+
+.video-category {
+    background: var(--accent);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.video-date {
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(135deg, var(--primary) 0%, #2c3a4d 100%);
+    color: var(--white);
+    text-align: center;
+    padding: 80px 20px;
+    margin-top: 60px;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    border-radius: 50px;
+    background: var(--accent);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(212, 165, 116, 0.3);
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(212, 165, 116, 0.4);
+}
+
+/* Footer */
+footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 50px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 70%;
+        max-width: 300px;
+        background: var(--primary);
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        transition: right 0.3s ease;
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .filter-btn {
+        margin: 5px;
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+
+    .cta-section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+<a href="index.html" class="logo-link">
+<img src="https://i.ibb.co/LXYkrTf7/logo-Emanuel.jpg" alt="Logo Emanuel">
+</a>
+<ul class="nav-links">
+<li><a href="index.html#despre">Despre</a></li>
+<li><a href="index.html#conducere">Conducere</a></li>
+<li><a href="index.html#program">Program</a></li>
+<li><a href="index.html#live">Live</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="galerie-foto.html">Galerie Foto</a></li>
+<li><a href="galerie-video.html">Galerie Video</a></li>
+</ul>
+<div class="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+</div>
+</header>
+
+<section class="page-header">
+<div class="container">
+<h1>Galerie Video</h1>
+<p>Predici, învățături și momente speciale</p>
+</div>
+</section>
+
+<section class="video-section">
+<div class="container">
+<div class="video-filter">
+<button class="filter-btn active" data-filter="all">Toate</button>
+<button class="filter-btn" data-filter="predici">Predici</button>
+<button class="filter-btn" data-filter="invatatura">Învățătură</button>
+<button class="filter-btn" data-filter="evenimente">Evenimente</button>
+<button class="filter-btn" data-filter="tineret">Tineret</button>
+</div>
+
+<div class="video-grid">
+<!-- Video 1 - Predică -->
+<div class="video-item" data-category="predici">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Credința în vremuri grele</h3>
+<p>O predică despre puterea credinței în momentele de încercare și cum să rămânem tari în Domnul.</p>
+<div class="video-meta">
+<span class="video-category">Predică</span>
+<span class="video-date">14 Feb 2026</span>
+</div>
+</div>
+</div>
+
+<!-- Video 2 - Învățătură -->
+<div class="video-item" data-category="invatatura">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Studiu biblic - Epistola către Romani</h3>
+<p>Continuăm seria de studii biblice asupra Epistolei către Romani, capitolul 8.</p>
+<div class="video-meta">
+<span class="video-category">Învățătură</span>
+<span class="video-date">11 Feb 2026</span>
+</div>
+</div>
+</div>
+
+<!-- Video 3 - Eveniment -->
+<div class="video-item" data-category="evenimente">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Conferință specială - Puterea rugăciunii</h3>
+<p>Conferință specială despre importanța și puterea rugăciunii în viața credinciosului.</p>
+<div class="video-meta">
+<span class="video-category">Eveniment</span>
+<span class="video-date">7 Feb 2026</span>
+</div>
+</div>
+</div>
+
+<!-- Video 4 - Tineret -->
+<div class="video-item" data-category="tineret">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Întâlnire tineret - Chemarea lui Dumnezeu</h3>
+<p>Discuție cu tinerii despre cum să descoperim și să urmăm chemarea lui Dumnezeu pentru viața noastră.</p>
+<div class="video-meta">
+<span class="video-category">Tineret</span>
+<span class="video-date">3 Feb 2026</span>
+</div>
+</div>
+</div>
+
+<!-- Video 5 - Predică -->
+<div class="video-item" data-category="predici">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Familia după inima lui Dumnezeu</h3>
+<p>Mesaj despre cum să construim familii puternice, bazate pe principii biblice.</p>
+<div class="video-meta">
+<span class="video-category">Predică</span>
+<span class="video-date">31 Ian 2026</span>
+</div>
+</div>
+</div>
+
+<!-- Video 6 - Evenimente -->
+<div class="video-item" data-category="evenimente">
+<div class="video-thumbnail">
+<iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</div>
+<div class="video-info">
+<h3>Botez - Februarie 2026</h3>
+<p>Ceremonie de botez - mărturii și momentul special al botezului în apă.</p>
+<div class="video-meta">
+<span class="video-category">Eveniment</span>
+<span class="video-date">28 Ian 2026</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="cta-section">
+<div class="container">
+<h2>Urmărește transmisiunile LIVE</h2>
+<p>Alătură-te comunității noastre online și urmărește serviciile divine în direct</p>
+<a href="https://www.youtube.com/@bisericaemanueldeva/streams" target="_blank" class="btn">
+Accesează canalul YouTube
+</a>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>© 2026 Biserica Penticostală Emanuel Deva · Toate drepturile rezervate</p>
+</div>
+</footer>
+
+<script>
+// Hamburger menu toggle
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+});
+
+// Close menu when clicking on a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('active');
+    });
+});
+
+// Video filter
+const filterBtns = document.querySelectorAll('.filter-btn');
+const videoItems = document.querySelectorAll('.video-item');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        filterBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+        
+        const filter = btn.getAttribute('data-filter');
+        
+        videoItems.forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>
